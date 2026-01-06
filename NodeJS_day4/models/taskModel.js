@@ -12,7 +12,7 @@ const taskSchema = new mongoose.Schema({
   }
 });
 // The collection name in MongoDB will be 'tasks' (Mongoose pluralizes model names)
-const Task = mongoose.model("Task", taskSchema);
+const Task = mongoose.model("test", taskSchema);
 
 // Mongoose model for tasks
 module.exports = Task;
